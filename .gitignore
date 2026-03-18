@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Data (never commit real store data)
+data/raw/
+*.csv
+
+# IDE
+.vscode/
+.DS_Store
